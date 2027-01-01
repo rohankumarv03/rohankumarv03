@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:142D4E&height=180&section=header&text=ROHAN%20KUMAR&fontSize=42&fontColor=FFFFFF&fontAlignY=45&desc=DATA%20SCIENCE%20%7C%20MACHINE%20LEARNING&descSize=15&descAlignY=70&descColor=94A3B8" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:142D4E&height=180&section=header&text=ROHAN%20KUMAR%20VISHWAKARMA&fontSize=36&fontColor=FFFFFF&fontAlignY=45&desc=DATA%20SCIENCE%20%7C%20MACHINE%20LEARNING&descSize=15&descAlignY=70&descColor=94A3B8" width="100%" />
 
 </div>
 
