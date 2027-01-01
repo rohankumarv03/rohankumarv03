@@ -89,17 +89,19 @@ A machine learning classification project focused on identifying emotions from t
 
 [View Repository](https://github.com/rohankumarv03/emotion-detection-ml)
 
+
 ## GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rohankumarv03&show_icons=true&theme=github_dark&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=rohankumarv03&show_icons=true&theme=github_dark&hide_border=true" height="170" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohankumarv03&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohankumarv03&layout=compact&theme=github_dark&hide_border=true&langs_count=6" height="170" />
 
-<img src="https://streak-stats.demolab.com?user=rohankumarv03&theme=github-dark-blue&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=rohankumarv03&theme=github-dark-blue&hide_border=true" height="170" />
 
 </div>
+
 
 ## Currently Learning
 
