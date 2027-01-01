@@ -9,10 +9,11 @@
 
 ## About Me
 
-I am a Computer Science Engineering student specializing in Data Science. I build machine learning applications that go beyond the notebook, with APIs and user interfaces that make models usable.
+I'm a Computer Science Engineering student specializing in Data Science, passionate about Machine Learning, Artificial Intelligence, and solving real-world problems through data.
 
-- **Focus:** Machine learning, predictive analytics and data analysis
-- **Currently learning:** Advanced ML algorithms, data structures and algorithms, SQL and model deployment
+I enjoy exploring machine learning algorithms, working with data, and building practical projects that turn ideas into working applications.
+
+Currently strengthening my skills in Python, SQL, Machine Learning, Data Analysis, and NLP through continuous learning and hands-on projects.
 
 ## Featured Projects
 
