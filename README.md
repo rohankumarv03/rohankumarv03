@@ -48,18 +48,21 @@ Currently focused on strengthening my foundations in Data Science and Machine Le
 
 ## Selected Projects
 
-### CineMatch – Movie Recommendation System
 
-A content-based movie recommendation system that recommends movies based on multiple content features.
+### CineMatch – Content-Based Movie Recommendation System
 
-- Implemented TF-IDF vectorization and cosine similarity.
-- Used movie overviews, genres, taglines, directors, and cast information.
-- Developed movie search and recommendation functionality.
-- Built an interactive application using Streamlit.
+A movie recommendation application that uses machine learning and natural language processing to identify and recommend movies based on content similarity.
 
-**Technologies:** Python, Pandas, Scikit-learn, NLTK, Streamlit, FastAPI
+- Implemented TF-IDF vectorization and cosine similarity for movie recommendations.
+- Combined movie overviews, genres, taglines, directors, and cast information.
+- Developed intelligent movie search with partial-word and typo-tolerant matching.
+- Integrated OMDb API for movie posters and additional details.
+- Built a FastAPI backend with a Streamlit frontend.
+
+**Technologies:** Python, Pandas, Scikit-learn, NLTK, FastAPI, Streamlit
 
 [View Repository](https://github.com/rohankumarv03/movie-recommendation-system)
+
 
 
 ### FloodSense – AI-Powered Flood Forecasting and Risk Analysis
