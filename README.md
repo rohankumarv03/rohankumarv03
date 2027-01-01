@@ -49,9 +49,12 @@ Currently focused on strengthening my foundations in Data Science and Machine Le
 ## Selected Projects
 
 
-### CineMatch – Content-Based Movie Recommendation System
+# CineMatch
+### Content-Based Movie Recommendation System
 
-A movie recommendation application that uses machine learning and natural language processing to identify and recommend movies based on content similarity.
+A machine learning-powered movie recommendation
+application that helps users discover movies based
+on content similarity.
 
 - Implemented TF-IDF vectorization and cosine similarity for movie recommendations.
 - Combined movie overviews, genres, taglines, directors, and cast information.
@@ -61,7 +64,7 @@ A movie recommendation application that uses machine learning and natural langua
 
 **Technologies:** Python, Pandas, Scikit-learn, NLTK, FastAPI, Streamlit
 
-[View Repository](https://github.com/rohankumarv03/movie-recommendation-system)
+[View Repository](https://github.com/rohankumarv03/CineMatch)
 
 
 
