@@ -12,7 +12,6 @@
 I am a Computer Science Engineering student specializing in Data Science. I build machine learning applications that go beyond the notebook, with APIs and user interfaces that make models usable.
 
 - **Focus:** Machine learning, predictive analytics and data analysis
-- **Currently building:** FloodSense, a flood forecasting and risk analysis system
 - **Currently learning:** Advanced ML algorithms, data structures and algorithms, SQL and model deployment
 
 ## Featured Projects
